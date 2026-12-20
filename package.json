@@ -64,5 +64,24 @@
     "collectCoverageFrom": ["**/*.(t|j)s"],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "overrides": {
+    "body-parser": "2.4.0",
+    "proxy-addr": "2.0.8",
+    "multer": "2.5.0",
+    "fast-uri": "3.1.9",
+    "handlebars": "4.7.10",
+    "ws": "8.23.2",
+    "cross-spawn": "7.1.2",
+    "qs": "6.16.3",
+    "terser": "5.51.4",
+    "browserslist": "4.28.9",
+    "baseline-browser-mapping": "2.11.44",
+    "brace-expansion@1": "1.1.22",
+    "brace-expansion@2": "2.1.8",
+    "brace-expansion@5": "5.0.13",
+    "js-yaml@3": "3.15.3",
+    "js-yaml@4": "4.3.3",
+    "minimatch@>=9": "11.0.13"
   }
 }
